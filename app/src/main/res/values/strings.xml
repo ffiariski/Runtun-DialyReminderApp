@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">Runtun</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Hari Ini</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_reminder">Pengingat</string>
+
+    <!-- Today Screen -->
+    <string name="today_subtitle_active">%1$d dari %2$d tugas selesai</string>
+    <string name="today_subtitle_all_done">Semua tugas tuntas! Streak terjaga</string>
+    <string name="today_subtitle_empty">Mulai bangun rutinitas pertamamu</string>
+    <string name="streak_label_unit">hari beruntun</string>
+    <string name="streak_best_badge">Rekor %1$d hari</string>
+    <string name="streak_status_done_today">Luar biasa! Hari ini tuntas.</string>
+    <string name="streak_status_keep_alive">Selesaikan %1$d tugas lagi agar streak bertambah.</string>
+    <string name="streak_status_start_today">Selesaikan semua tugas hari ini untuk mulai streak.</string>
+    <string name="streak_status_no_tasks">Tambahkan tugas harian pertamamu di bawah.</string>
+    <string name="section_daily_tasks">Tugas Rutin Harian</string>
+    <string name="fab_add_task">Tugas Baru</string>
+    <string name="empty_tasks_title">Belum ada tugas rutin</string>
+    <string name="empty_tasks_desc">Tambahkan beberapa kebiasaan sederhana yang ingin kamu lakukan setiap hari. Day streak bertambah otomatis saat semuanya selesai.</string>
+    <string name="empty_tasks_cta">Tambah Tugas Pertama</string>
+    <string name="all_done_banner_title">Target hari ini tercapai!</string>
+    <string name="all_done_banner_desc">Day streak kamu sekarang %1$d hari. Sampai jumpa besok!</string>
+
+    <!-- Task Actions & Sheet -->
+    <string name="sheet_title_add">Tambah Tugas Harian</string>
+    <string name="sheet_title_edit">Ubah Tugas Harian</string>
+    <string name="label_task_name">Nama tugas</string>
+    <string name="placeholder_task_name">Misal: Minum 8 gelas air</string>
+    <string name="error_task_name_empty">Nama tugas tidak boleh kosong</string>
+    <string name="label_task_note">Catatan singkat (opsional)</string>
+    <string name="placeholder_task_note">Misal: Pagi setelah bangun tidur</string>
+    <string name="label_task_time">Waktu ideal (opsional)</string>
+    <string name="label_pick_icon">Pilih ikon kategori</string>
+    <string name="label_quick_suggestions">Ide cepat</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Ubah</string>
+    <string name="dialog_delete_title">Hapus tugas ini?</string>
+    <string name="dialog_delete_desc">Tugas \"%1$s\" akan dihapus dari daftar harianmu. Riwayat hari-hari sebelumnya tetap aman.</string>
+    <string name="cd_toggle_task">Tandai selesai %1$s</string>
+    <string name="cd_more_options">Opsi lainnya untuk %1$s</string>
+    <string name="cd_empty_illustration">Ilustrasi buku catatan rutinitas harian</string>
+    <string name="cd_all_done_illustration">Ilustrasi api streak dan karangan daun kemenangan</string>
+    <string name="cd_add_task">Tambah tugas baru</string>
+    <string name="cd_prev_month">Bulan sebelumnya</string>
+    <string name="cd_next_month">Bulan berikutnya</string>
+    <string name="snackbar_streak_up">Hebat! Day streak naik jadi %1$d hari!</string>
+    <string name="snackbar_task_added">Tugas \"%1$s\" ditambahkan</string>
+    <string name="snackbar_task_updated">Tugas diperbarui</string>
+    <string name="snackbar_task_deleted">Tugas \"%1$s\" dihapus</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Riwayat Streak</string>
+    <string name="kpi_current_streak">Streak Kini</string>
+    <string name="kpi_best_streak">Rekor Terbaik</string>
+    <string name="kpi_total_days">Hari Tuntas</string>
+    <string name="kpi_days_suffix">%1$d hari</string>
+    <string name="section_weekly_chart">Progres 7 Hari Terakhir</string>
+    <string name="section_calendar">Kalender Bulanan</string>
+    <string name="legend_done">Tuntas</string>
+    <string name="legend_partial">Sebagian</string>
+    <string name="legend_missed">Belum</string>
+    <string name="day_detail_done">%1$d/%2$d tugas selesai • Tuntas!</string>
+    <string name="day_detail_partial">%1$d/%2$d tugas selesai</string>
+    <string name="day_detail_empty">Tidak ada catatan tugas pada tanggal ini.</string>
+
+    <!-- Reminder Screen -->
+    <string name="reminder_title">Pengingat &amp; Notifikasi</string>
+    <string name="perm_title_granted">Notifikasi aktif</string>
+    <string name="perm_desc_granted">Perangkat siap menerima pengingat harian dari Runtun.</string>
+    <string name="perm_title_denied">Izin notifikasi belum aktif</string>
+    <string name="perm_desc_denied">Izinkan notifikasi agar Runtun bisa mengingatkanmu sebelum hari berakhir.</string>
+    <string name="perm_cta_enable">Aktifkan</string>
+    <string name="setting_daily_reminder_title">Pengingat harian</string>
+    <string name="setting_daily_reminder_desc">Kirim notifikasi rutin setiap hari</string>
+    <string name="setting_reminder_time_title">Jam pengingat</string>
+    <string name="setting_reminder_time_desc">Dikirim sekitar pukul %1$s</string>
+    <string name="setting_smart_title">Pengingat cerdas</string>
+    <string name="setting_smart_desc">Hanya kirim jika masih ada tugas yang belum selesai</string>
+    <string name="setting_celebration_title">Notifikasi perayaan streak</string>
+    <string name="setting_celebration_desc">Tampilkan ucapan selamat saat semua tugas hari ini selesai</string>
+    <string name="setting_test_button">Kirim Notifikasi Uji Coba</string>
+    <string name="snackbar_test_sent">Notifikasi uji coba dikirim</string>
+    <string name="snackbar_reminder_saved">Pengingat diatur pukul %1$s</string>
+    <string name="snackbar_reminder_off">Pengingat harian dimatikan</string>
+    <string name="snackbar_perm_needed">Aktifkan izin notifikasi terlebih dahulu</string>
+    <string name="local_storage_note">Semua tugas dan riwayat streak disimpan secara lokal di perangkat ini.</string>
+    <string name="dynamic_icon_title">Logo Aplikasi Dinamis</string>
+    <string name="dynamic_icon_desc">Logo otomatis berubah gelap abu-abu saat streak belum menyala dan oranye saat semua tugas hari ini selesai.</string>
+    <string name="dynamic_icon_inactive_label">Belum menyala</string>
+    <string name="dynamic_icon_active_label">Menyala!</string>
+    <string name="dynamic_icon_status_active">Aktif sekarang</string>
+    <string name="cd_app_logo_active">Logo Runtun oranye aktif</string>
+    <string name="cd_app_logo_inactive">Logo Runtun gelap abu-abu belum aktif</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminder_name">Pengingat Tugas Harian</string>
+    <string name="notif_channel_reminder_desc">Pengingat rutin untuk menyelesaikan daftar tugas dan menjaga day streak</string>
+    <string name="notif_channel_celebration_name">Perayaan Streak</string>
+    <string name="notif_channel_celebration_desc">Ucapan selamat saat semua tugas harian selesai</string>
+    <string name="notif_reminder_title">Waktunya jaga streak kamu!</string>
+    <string name="notif_reminder_body_incomplete">Masih ada %1$d tugas rutin hari ini. Selesaikan sebelum tengah malam untuk streak %2$d hari.</string>
+    <string name="notif_reminder_body_all_done">Semua tugas hari ini sudah tuntas! Streak kamu bertahan di %1$d hari.</string>
+    <string name="notif_reminder_body_no_tasks">Yuk tambahkan daftar tugas rutin pertamamu hari ini.</string>
+    <string name="notif_test_title">Halo dari Runtun!</string>
+    <string name="notif_test_body">Notifikasi berhasil aktif. Pengingat harianmu siap menjaga streak setiap hari.</string>
+    <string name="notif_celebration_title">Day streak naik jadi %1$d hari!</string>
+    <string name="notif_celebration_body">Semua tugas rutin hari ini sudah selesai. Pertahankan konsistensimu!</string>
+</resources>

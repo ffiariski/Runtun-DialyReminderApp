@@ -1,0 +1,6 @@
+{
+  "name": "Runtun",
+  "description": "Aplikasi pelacak tugas rutin harian dan day streak pribadi dengan pengingat notifikasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
